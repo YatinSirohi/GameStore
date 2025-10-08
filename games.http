@@ -1,0 +1,24 @@
+# GET http://localhost:5124/games/
+
+POST http://localhost:5124/games
+Content-Type: application/json
+
+{
+    "name": "Elden Ring",
+    "genreId": 4,
+    "price": 59.99,
+    "releaseDate": "2022-02-25",
+    "Genre": "Action"
+}
+
+# PUT http://localhost:5124/games/1
+# Content-Type: application/json
+
+# {
+#     "name": "The Legend of Zelda: Breath of the Wild (Updated)",
+#     "genre": "Action-adventure",
+#     "price": 54.99,
+#     "releaseDate": "2017-03-03"
+# }
+
+# DELETE http://localhost:5124/games/5
